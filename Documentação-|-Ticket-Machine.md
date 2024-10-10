@@ -14,7 +14,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 1.2 Diagrama dos Casos de Uso
 
-![Diagrama de Casos de uso](img/diagrama_de_casos_de_uso.png)
+![](https://github.com/guilhermevieirasilvagoncalves/Source-Code-Inspection/blob/16ced1c5cfd3ba1fd7918d85284366a41133f148/img/diagrama_de_casos_de_uso.png)
 
 ### 1.3 Especificação dos Casos de Uso
 
