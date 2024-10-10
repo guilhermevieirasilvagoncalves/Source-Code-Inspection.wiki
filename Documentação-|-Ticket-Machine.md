@@ -84,7 +84,5 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 ### 2.5 Diagrama de Sequência – Solicitar troco
 [Diagrama não representado em texto]
 
-**Notas**:
-- Inconsistência: O método getSaldo deve ser realizado antes do método Imprimir.
-- O diagrama não mostra zerar o saldo do usuário, o que é uma falha crítica.
+
 
