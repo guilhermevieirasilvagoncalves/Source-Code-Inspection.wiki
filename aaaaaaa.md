@@ -108,22 +108,22 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 2.1 Diagrama de Classes Principal
 
-(imagem do diagrama)
+![](https://github.com/guilhermevieirasilvagoncalves/Source-Code-Inspection/blob/16ced1c5cfd3ba1fd7918d85284366a41133f148/img/diagrama_de_classes_principal.png)
 
 ### 2.2 Diagrama de Classes de interação
 
-(imagem do diagrama)
+![](https://github.com/guilhermevieirasilvagoncalves/Source-Code-Inspection/blob/16ced1c5cfd3ba1fd7918d85284366a41133f148/img/diagrama_de_interacao.png)
 
 ### 2.3 Diagrama de Sequência – Inserir dinheiro
 
-(imagem do diagrama)
+![](https://github.com/guilhermevieirasilvagoncalves/Source-Code-Inspection/blob/16ced1c5cfd3ba1fd7918d85284366a41133f148/img/diagrama_de_sequencia_inserir_dinheiro.png)
 
 ### 2.4 Diagrama de Sequência – Solicitar bilhete
 
-(imagem do diagrama)
+![](https://github.com/guilhermevieirasilvagoncalves/Source-Code-Inspection/blob/16ced1c5cfd3ba1fd7918d85284366a41133f148/img/diagrama_de_sequencia_solicitar_bilhete.png)
 
 ### 2.5 Diagrama de Sequência – Solicitar troco
 
-(imagem do diagrama)
+![](https://github.com/guilhermevieirasilvagoncalves/Source-Code-Inspection/blob/16ced1c5cfd3ba1fd7918d85284366a41133f148/img/diagrama_de_sequencia_solicitar_troco.png)
 
 *É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.*
