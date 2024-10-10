@@ -1,4 +1,4 @@
-# TICKET MACHINE
+# Ticket Machine
 
 **Autor:** Calebe de Paula Bianchini
 
@@ -36,7 +36,8 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 | Ações do Ator | Ações do Sistema |
 |---------------|------------------|
-| 1. O Cliente insere uma nota de papel-moeda. | 2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes. |
+| 1. O Cliente insere uma nota de papel-moeda. | |
+|               | 2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes. |
 |               | 3. O Sistema valida a nota de papel-moeda inserida. |
 |               | 4. O Sistema adiciona o valor ao saldo disponível. |
 |               | 5. O Sistema informa que a nota de papel-moeda foi aceita. |
@@ -48,7 +49,8 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 |---------------|------------------|
 |               | 1. O Sistema devolve a nota de papel-moeda. |
 |               | 2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida. |
-| 3. O Cliente retira a nota de papel-moeda. | 4. Volta ao passo 6 do Fluxo Principal. |
+| 3. O Cliente retira a nota de papel-moeda. | |
+| | 4. Volta ao passo 6 do Fluxo Principal. |
 
 #### 1.3.2 CSU02 – Solicitar bilhete
 
@@ -68,7 +70,8 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 | Ações do Ator | Ações do Sistema |
 |---------------|------------------|
-| 1. O Cliente solicita impressão do bilhete de transporte. | 2. O Sistema verifica o saldo e emite o bilhete. |
+| 1. O Cliente solicita impressão do bilhete de transporte. | |
+| | 2. O Sistema verifica o saldo e emite o bilhete. |
 |               | 3. O sistema informa o saldo atual. Caso de Uso é encerrado. |
 
 **Fluxo de Exceção 1**: 2a. O saldo é insuficiente para emissão do bilhete.
@@ -96,9 +99,10 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 | Ações do Ator | Ações do Sistema |
 |---------------|------------------|
-| 1. O Cliente solicita devolução do saldo restante como troco. | 2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda. |
+| 1. O Cliente solicita devolução do saldo restante como troco. | |
+| | 2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda. |
 |               | 3. O Sistema zera o valor do saldo. |
-|               | 4. O sistema informa o saldo atual. Caso de Uso é encerrado. |
+|               | 3. O sistema informa o saldo atual. Caso de Uso é encerrado. |
 
 ## 2. Projeto Orientado a Objetos
 
